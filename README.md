@@ -12,7 +12,7 @@ A RESTful backend API for managing financial records with role-based access cont
 - **Validation:** express-validator
 
 ## Project Structure
-
+ 
 ```
 ├── prisma/
 │   ├── schema.prisma      # database schema
@@ -31,7 +31,7 @@ A RESTful backend API for managing financial records with role-based access cont
 │   │   └── prisma.js      # prisma client instance
 │   ├── app.js             # express app setup
 │   └── server.js          # entry point
-├── .env.example
+|
 └── README.md
 ```
 
